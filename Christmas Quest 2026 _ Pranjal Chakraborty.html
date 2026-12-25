@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<!-- saved from url=(0053)http://127.0.0.1:5500/christmas_quest_2026/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07152c">
+  <title>Christmas Quest 2026 | Pranjal Chakraborty</title>
+  <link rel="stylesheet" href="./Christmas Quest 2026 _ Pranjal Chakraborty_files/style.css">
+<style>@keyframes confettiFall{to{transform:translateY(110vh) rotate(540deg);opacity:0}} .greeting-card.premium{animation:cardGlow 3s ease-in-out infinite alternate}@keyframes cardGlow{to{box-shadow:0 0 40px #e9c76b55,0 20px 65px #0007}}</style></head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="http://127.0.0.1:5500/christmas_quest_2026/index.html#home">❄ Christmas Quest <span>2026</span></a>
+    <div class="creator">A holiday adventure by <strong>Pranjal Chakraborty</strong></div>
+  </header>
+
+  <main>
+    <section id="home" class="hero panel">
+      <div class="hero-glow"></div>
+      <p class="eyebrow">✦ A MAGICAL CHRISTMAS EXPERIENCE ✦</p>
+      <h1>Christmas <em>Quest</em> 2026</h1>
+      <p class="lead">Help Santa find his missing gifts. Earn points. Unlock Christmas magic.</p>
+      <div class="hero-art" aria-label="Christmas tree, presents and Santa">
+        <span class="star">✦</span><span class="tree">🎄</span><span class="santa">🎅</span>
+        <span class="gift gift-one">🎁</span><span class="gift gift-two">🎁</span>
+      </div>
+      <p class="byline">Created with ❤️ by <strong>Pranjal Chakraborty</strong></p>
+      <button id="startBtn" class="btn primary" disabled="">START GAME <span>→</span></button>
+      <p class="micro">5 levels · 20 points each · 100 points total</p>
+    </section>
+
+    <section id="game" class="game-section panel">
+      <div class="section-heading">
+        <p class="eyebrow">SANTA NEEDS YOUR HELP</p>
+        <h2>The Great Gift Hunt</h2>
+        <p>Choose the correct answer to recover each missing gift.</p>
+      </div>
+      <div class="scorebar">
+        <div><span class="muted">YOUR SCORE</span><strong id="score">0</strong><small>/ 100</small></div>
+        <div class="progress-wrap"><div id="progress" class="progress" style="width: 0%;"></div></div>
+        <div><span class="muted">LEVEL</span><strong id="levelNum">1</strong><small>/ 5</small></div>
+      </div>
+      <div class="game-card">
+        <div class="level-icon" id="levelIcon">🛷</div>
+        <p class="eyebrow" id="levelLabel">LEVEL 01 · SANTA'S WORKSHOP</p>
+        <h3 id="question">Santa's first gift list is missing. Where should he search?</h3>
+        <p id="hint" class="hint hidden">Hint: The elves make and wrap presents here.</p>
+        <div id="answers" class="answers"><button class="answer">1. The beach</button><button class="answer">2. Santa's workshop</button><button class="answer">3. A volcano</button></div>
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+        <div class="game-actions">
+          <button id="hintBtn" class="btn secondary">Show hint</button>
+          <button id="nextBtn" class="btn primary hidden">Next level →</button>
+        </div>
+      </div>
+      <p class="keyboard-note">Tip: You can tap an answer or use keys 1, 2 and 3.</p>
+    </section>
+
+    <section id="rewards" class="panel rewards hidden">
+      <p class="eyebrow">YOUR CHRISTMAS REWARD</p>
+      <h2 id="rewardTitle">You did it!</h2>
+      <p id="rewardText"></p>
+      <div class="reward-score"><span id="finalScore">0</span><small>POINTS</small></div>
+      <label class="name-label" for="playerName">Your name</label>
+      <input id="playerName" maxlength="28" placeholder="Enter your name" autocomplete="name">
+      <button id="greetingBtn" class="btn primary">Unlock my greeting card ✨</button>
+      <p class="micro">Your score is validated by the C game module running in WebAssembly.</p>
+    </section>
+
+    <section id="greeting" class="greeting-section hidden">
+      <div class="greeting-card" id="greetingCard">
+        <div class="card-top">✦ A LITTLE CHRISTMAS MAGIC ✦</div>
+        <div class="card-tree">🎄</div>
+        <p class="eyebrow">A GREETING FROM PRANJAL</p>
+        <h2>🎄 Merry Christmas! 🎄</h2>
+        <p class="congrats">Congratulations, <strong id="greetName">Friend</strong>!</p>
+        <p>You have successfully completed<br><strong>Pranjal's Christmas Quest!</strong></p>
+        <p>May your Christmas be filled with happiness, love, laughter, success, and wonderful memories.</p>
+        <p>Wishing you a magical Christmas<br>and a fantastic New Year!</p>
+        <p class="warm-wishes">With warm wishes,<br><strong>Pranjal Chakraborty ❤️</strong></p>
+        <div class="greeting-score">Your final score: <strong id="greetScore">0 / 100</strong></div>
+        <div id="ultimateGift" class="ultimate-gift hidden">🎁 Ultimate surprise unlocked! May every kind wish find its way to you.</div>
+        <button id="openGift" class="gift-button" aria-label="Open Christmas present">🎁</button>
+        <p id="giftMessage" class="gift-message">Tap the present to open your Christmas surprise.</p>
+        <button id="musicBtn" class="btn secondary hidden">♫ Play Christmas music</button>
+        <p class="music-note hidden" id="musicNote">Original festive melody. Music is available for scores of 60 or more.</p>
+      </div>
+      <div class="creator-message panel">
+        <p class="eyebrow">A NOTE FROM THE CREATOR</p>
+        <h2>🎅 A Special Message from Pranjal</h2>
+        <p>Hello, my friend!</p>
+        <p>I created this little Christmas adventure to make your holiday more special.</p>
+        <p>I hope you enjoyed playing the game, collecting points, and unlocking your Christmas surprise.</p>
+        <p>Remember, the greatest gift of Christmas is spreading happiness and kindness.</p>
+        <p>Merry Christmas!</p>
+        <strong>With love,<br>Pranjal Chakraborty 🎄</strong>
+      </div>
+      <button id="playAgain" class="btn secondary">Play again</button>
+    </section>
+
+    <section class="secret-toast hidden" id="secretToast" role="status">
+      <div>🎁 Secret Surprise Unlocked!</div>
+      <p>You discovered the creator's secret!</p>
+      <strong>Merry Christmas from<br>Pranjal Chakraborty! 🎅</strong>
+    </section>
+  </main>
+
+  <footer>Made with ❤️ and Christmas Magic<br><strong>by Pranjal Chakraborty</strong><br><small>© 2026 Pranjal Chakraborty</small></footer>
+  <script src="./Christmas Quest 2026 _ Pranjal Chakraborty_files/main.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
